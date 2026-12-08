@@ -1122,6 +1122,11 @@ img, svg {
   animation: spinPortalGlow 14s linear infinite;
 }
 
+.bubbling-portal-ring-hero {
+  width: 375px;
+  height: 375px;
+}
+
 @keyframes spinPortalGlow {
   0% { filter: hue-rotate(0deg); }
   50% { filter: hue-rotate(18deg); }
@@ -1381,7 +1386,8 @@ img, svg {
     font-size: 2.6rem;
   }
 
-  .bubbling-portal-ring {
+  .bubbling-portal-ring,
+  .bubbling-portal-ring-hero {
     width: 265px;
     height: 265px;
   }
