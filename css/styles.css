@@ -406,6 +406,58 @@ img, svg {
   align-items: center;
 }
 
+.hero-social-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.social-quick-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.48rem 0.9rem;
+  background: rgba(12, 22, 24, 0.88);
+  border: 1px solid rgba(55, 253, 118, 0.32);
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--text-main);
+  transition: all 0.22s ease;
+}
+
+.social-quick-link svg {
+  color: var(--neon-green);
+  flex-shrink: 0;
+}
+
+.social-quick-link:hover {
+  border-color: var(--neon-green);
+  color: var(--neon-green);
+  box-shadow: 0 0 14px rgba(55, 253, 118, 0.3);
+  transform: translateY(-2px);
+}
+
+.footer-socials {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+}
+
+.footer-socials a {
+  color: var(--text-muted);
+  transition: color 0.2s ease;
+}
+
+.footer-socials a:hover {
+  color: var(--neon-green);
+}
+
 /* Hero Right: Interactive 3D Tilt Portal Character Stage */
 .hero-visual-stage {
   position: relative;
