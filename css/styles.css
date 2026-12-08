@@ -714,6 +714,7 @@ img, svg {
   font-family: var(--font-display);
   font-size: 1.25rem;
   color: var(--text-white);
+  margin-top: 1.1rem;
   margin-bottom: 0.55rem;
 }
 
@@ -972,6 +973,11 @@ img, svg {
   color: var(--text-white);
   margin-bottom: 0.9rem;
   text-transform: uppercase;
+}
+
+.setflow-lead {
+  color: #cfd8df;
+  margin-bottom: 0.5rem;
 }
 
 .setflow-pillars {
