@@ -1,0 +1,1347 @@
+/* ==========================================================================
+   CARLOS STEFAN (STEFAN OLIVEIRA) — INTERDIMENSIONAL CYBER PORTFOLIO
+   Visual Palette & Geometry inspired by ew.academy (#050d10, #37FD76, Orbitron)
+   ========================================================================== */
+
+:root {
+  --bg-root: #050d10;
+  --bg-deep: #03080a;
+  --bg-surface: #0c1618;
+  --bg-card: #101c1f;
+  --bg-card-hover: #142529;
+  --bg-faq: #040404;
+
+  --neon-green: #37fd76;
+  --neon-green-hover: #2fd663;
+  --neon-green-soft: rgba(55, 253, 118, 0.16);
+  --neon-green-glow: rgba(55, 253, 118, 0.72);
+  --neon-lime: #b7ff00;
+  --neon-cyan: #00b7d7;
+  --neon-cyan-bright: #1be7ff;
+  --neon-gold: #ffea00;
+  --neon-red: #ff2244;
+
+  --text-main: #ededed;
+  --text-white: #ffffff;
+  --text-muted: #99a1af;
+  --text-dark: #050d10;
+
+  --border-subtle: #1e2939;
+  --border-neon: rgba(55, 253, 118, 0.55);
+
+  --font-display: 'Orbitron', sans-serif;
+  --font-body: 'Open Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --max-w: 1220px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-root);
+  color: var(--text-main);
+  font-family: var(--font-body);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+body {
+  background-color: var(--bg-root);
+  color: var(--text-main);
+  overflow-x: hidden;
+  position: relative;
+  min-height: 100vh;
+}
+
+::selection {
+  background: var(--neon-green);
+  color: var(--text-dark);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 9px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-deep);
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--neon-green), var(--neon-cyan));
+  border-radius: 4px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img, svg {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  position: relative;
+  z-index: 5;
+}
+
+/* Scroll Progress Portal Beam */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 0%;
+  background: linear-gradient(90deg, var(--neon-green), var(--neon-lime), var(--neon-cyan-bright));
+  box-shadow: 0 0 12px var(--neon-green);
+  z-index: 9999;
+  transition: width 0.08s linear;
+}
+
+/* Background Particle / Bioluminescent Spores Canvas */
+#portal-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.65;
+}
+
+/* Top Toxic Neon Liquid Splatter (EW Academy Hero Motif) */
+.top-slime-splatter {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 1680px;
+  pointer-events: none;
+  z-index: 2;
+  opacity: 0.72;
+}
+
+/* ==========================================================================
+   HEADER & NAVIGATION
+   ========================================================================== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(5, 13, 16, 0.84);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--border-subtle);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.site-header.scrolled {
+  border-bottom-color: rgba(55, 253, 118, 0.35);
+  box-shadow: 0 6px 30px rgba(0, 0, 0, 0.65);
+}
+
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 78px;
+  gap: 1.25rem;
+}
+
+.brand-logo img {
+  height: 44px;
+  width: auto;
+  transition: transform 0.25s ease;
+}
+
+.brand-logo:hover img {
+  transform: scale(1.03);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 1.65rem;
+  list-style: none;
+}
+
+.nav-links a {
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-main);
+  position: relative;
+  padding: 0.35rem 0;
+  transition: color 0.2s ease;
+}
+
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 2px;
+  background: var(--neon-green);
+  box-shadow: 0 0 8px var(--neon-green);
+  transition: width 0.25s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--neon-green);
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+  width: 100%;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.mobile-toggle {
+  display: none;
+  background: transparent;
+  border: 1px solid var(--border-neon);
+  color: var(--neon-green);
+  width: 42px;
+  height: 42px;
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+  clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 10px 100%, 0 calc(100% - 10px));
+}
+
+/* ==========================================================================
+   CHAMFERED HEXAGONAL BUTTONS (EW ACADEMY SIGNATURE)
+   ========================================================================== */
+.btn-wrapper {
+  display: inline-block;
+  filter: drop-shadow(0 0 10px rgba(55, 253, 118, 0.45));
+  transition: filter 0.25s ease, transform 0.25s ease;
+}
+
+.btn-wrapper:hover {
+  filter: drop-shadow(0 0 18px rgba(55, 253, 118, 0.85));
+  transform: translateY(-2px);
+}
+
+.btn-wrapper-cyan {
+  filter: drop-shadow(0 0 10px rgba(0, 183, 215, 0.45));
+}
+.btn-wrapper-cyan:hover {
+  filter: drop-shadow(0 0 18px rgba(27, 231, 255, 0.8));
+}
+
+.btn-hex {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 0.86rem;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  padding: 0.95rem 1.85rem;
+  background: var(--neon-green);
+  color: #000000;
+  border: none;
+  cursor: pointer;
+  clip-path: polygon(0 0, calc(100% - 18px) 0, 100% 18px, 100% 100%, 18px 100%, 0 calc(100% - 18px));
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.btn-hex:hover {
+  background: var(--neon-lime);
+}
+
+.btn-hex:active {
+  background: var(--neon-green-hover);
+}
+
+.btn-hex-sm {
+  padding: 0.6rem 1.15rem;
+  font-size: 0.74rem;
+  clip-path: polygon(0 0, calc(100% - 13px) 0, 100% 13px, 100% 100%, 13px 100%, 0 calc(100% - 13px));
+}
+
+.btn-hex-white {
+  background: var(--text-white);
+  color: #000000;
+}
+
+.btn-hex-white:hover {
+  background: var(--neon-cyan-bright);
+  color: #000000;
+}
+
+.btn-hex-dark {
+  background: var(--bg-card);
+  color: var(--neon-green);
+  border: 1px solid var(--neon-green);
+}
+
+/* ==========================================================================
+   HERO & MULTI-LAYER PARALLAX BIOME STAGE
+   ========================================================================== */
+.hero-section {
+  position: relative;
+  min-height: calc(100vh - 78px);
+  display: flex;
+  align-items: center;
+  padding: 4.5rem 0 8.5rem;
+  overflow: hidden;
+  z-index: 3;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.12fr 0.88fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.eyebrow-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.4rem 0.95rem;
+  background: rgba(16, 28, 31, 0.88);
+  border: 1px solid var(--border-neon);
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--neon-green);
+  margin-bottom: 1.35rem;
+  box-shadow: 0 0 18px rgba(55, 253, 118, 0.18);
+}
+
+.pulse-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--neon-green);
+  box-shadow: 0 0 10px var(--neon-green);
+  animation: pulseDot 1.8s infinite;
+}
+
+@keyframes pulseDot {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.45); opacity: 0.55; }
+}
+
+.hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.1rem, 4.3vw, 3.65rem);
+  font-weight: 900;
+  line-height: 1.12;
+  letter-spacing: -0.01em;
+  color: var(--text-white);
+  margin-bottom: 1.35rem;
+  text-transform: uppercase;
+}
+
+.text-neon {
+  color: var(--neon-green);
+  text-shadow: 0 0 24px rgba(55, 253, 118, 0.45);
+}
+
+.text-cyan {
+  color: var(--neon-cyan-bright);
+  text-shadow: 0 0 20px rgba(27, 231, 255, 0.4);
+}
+
+.hero-subtitle {
+  font-size: 1.08rem;
+  color: #cfd8df;
+  max-width: 600px;
+  margin-bottom: 1.8rem;
+}
+
+.hero-subtitle strong {
+  color: var(--text-white);
+}
+
+.hero-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-bottom: 2.1rem;
+}
+
+.tech-chip {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  padding: 0.32rem 0.72rem;
+  background: rgba(12, 22, 24, 0.9);
+  border: 1px solid rgba(0, 183, 215, 0.45);
+  color: var(--neon-cyan-bright);
+  border-radius: 4px;
+}
+
+.hero-cta-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+}
+
+/* Hero Right: Interactive 3D Tilt Portal Character Stage */
+.hero-visual-stage {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  perspective: 1100px;
+}
+
+.portal-card-frame {
+  position: relative;
+  width: 100%;
+  max-width: 500px;
+  padding: 5px;
+  background: linear-gradient(135deg, #37fd76 0%, #08ac39 50%, #00b7d7 100%);
+  clip-path: polygon(0 0, calc(100% - 28px) 0, 100% 28px, 100% 100%, 28px 100%, 0 calc(100% - 28px));
+  box-shadow: 0 0 40px rgba(55, 253, 118, 0.25);
+  transform-style: preserve-3d;
+  transition: transform 0.15s ease-out;
+}
+
+.portal-card-inner {
+  background: radial-gradient(circle at 50% 42%, #0e2428 0%, #050d10 78%);
+  clip-path: polygon(0 0, calc(100% - 26px) 0, 100% 26px, 100% 100%, 26px 100%, 0 calc(100% - 26px));
+  padding: 1.25rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.character-hero-img {
+  width: 100%;
+  height: auto;
+  animation: floatCharacter 5.5s ease-in-out infinite;
+}
+
+@keyframes floatCharacter {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+/* Multi-layer SVG Parallax Landscape & Brazilian Typical Flora at Hero Bottom */
+.parallax-biome {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -2px;
+  height: 230px;
+  pointer-events: none;
+  z-index: 4;
+  overflow: hidden;
+}
+
+.biome-layer {
+  position: absolute;
+  left: -4%;
+  width: 108%;
+  bottom: 0;
+  will-change: transform;
+}
+
+.biome-layer svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Gentle Wind Sway on SVG Trees & Fronds */
+.sway-slow {
+  transform-box: fill-box;
+  transform-origin: bottom center;
+  animation: windSway 6s ease-in-out infinite;
+}
+
+.sway-fast {
+  transform-box: fill-box;
+  transform-origin: bottom center;
+  animation: windSway 4.2s ease-in-out infinite reverse;
+}
+
+@keyframes windSway {
+  0%, 100% { transform: rotate(-1.8deg); }
+  50% { transform: rotate(2.2deg); }
+}
+
+/* ==========================================================================
+   METRICS BAR (EW ACADEMY COUNTER MOTIF)
+   ========================================================================== */
+.metrics-strip {
+  position: relative;
+  z-index: 6;
+  background: linear-gradient(180deg, #061115 0%, #09171b 100%);
+  border-top: 1px solid rgba(55, 253, 118, 0.28);
+  border-bottom: 1px solid rgba(0, 183, 215, 0.25);
+  padding: 2.5rem 0;
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  text-align: center;
+}
+
+.metric-item {
+  padding: 0.75rem;
+  position: relative;
+}
+
+.metric-number {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.4vw, 2.85rem);
+  font-weight: 900;
+  color: var(--neon-green);
+  text-shadow: 0 0 18px rgba(55, 253, 118, 0.45);
+  line-height: 1.1;
+  margin-bottom: 0.35rem;
+}
+
+.metric-label {
+  font-family: var(--font-display);
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-main);
+}
+
+/* ==========================================================================
+   SECTION HEADINGS
+   ========================================================================== */
+.section {
+  position: relative;
+  padding: 6rem 0;
+  z-index: 5;
+}
+
+.section-alt {
+  background: linear-gradient(180deg, rgba(12, 22, 24, 0.7) 0%, rgba(5, 13, 16, 0.95) 100%);
+}
+
+.section-header {
+  text-align: center;
+  max-width: 780px;
+  margin: 0 auto 3.8rem;
+}
+
+.section-kicker {
+  font-family: var(--font-display);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--neon-cyan-bright);
+  margin-bottom: 0.65rem;
+  display: block;
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 3.2vw, 2.65rem);
+  font-weight: 900;
+  text-transform: uppercase;
+  color: var(--text-white);
+  line-height: 1.18;
+  margin-bottom: 1rem;
+}
+
+.section-desc {
+  color: var(--text-muted);
+  font-size: 1.02rem;
+}
+
+/* ==========================================================================
+   4 SPECIALTY TRAILS (EW ACADEMY GLOWING PILL + 2x2 GRID)
+   ========================================================================== */
+.trails-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+.trail-card {
+  position: relative;
+  background: rgba(16, 28, 31, 0.88);
+  border: 1px solid rgba(55, 253, 118, 0.25);
+  padding: 2.2rem;
+  clip-path: polygon(0 0, calc(100% - 24px) 0, 100% 24px, 100% 100%, 24px 100%, 0 calc(100% - 24px));
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.35rem;
+}
+
+.trail-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--neon-green);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.55), 0 0 24px rgba(55, 253, 118, 0.16);
+}
+
+.trail-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.trail-icon-box {
+  width: 62px;
+  height: 62px;
+  border-radius: 14px;
+  background: #061013;
+  border: 1px solid rgba(55, 253, 118, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* EW Academy Signature Glowing Trail Pill */
+.trail-pill {
+  display: inline-block;
+  padding: 0.45rem 1.15rem;
+  border-radius: 999px;
+  background: #070d0f;
+  font-family: var(--font-display);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-white);
+}
+
+.pill-green {
+  box-shadow: 0 0 18px 3px rgba(55, 253, 118, 0.55), inset 0 6px 8px 0 rgba(55, 253, 118, 0.5);
+  border: 1px solid rgba(55, 253, 118, 0.7);
+}
+
+.pill-red {
+  box-shadow: 0 0 18px 3px rgba(255, 34, 68, 0.55), inset 0 6px 8px 0 rgba(255, 34, 68, 0.5);
+  border: 1px solid rgba(255, 34, 68, 0.75);
+}
+
+.pill-lime {
+  box-shadow: 0 0 18px 3px rgba(183, 255, 0, 0.55), inset 0 6px 8px 0 rgba(183, 255, 0, 0.5);
+  border: 1px solid rgba(183, 255, 0, 0.75);
+}
+
+.pill-gold {
+  box-shadow: 0 0 18px 3px rgba(255, 234, 0, 0.5), inset 0 6px 8px 0 rgba(255, 234, 0, 0.45);
+  border: 1px solid rgba(255, 234, 0, 0.75);
+}
+
+.trail-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  color: var(--text-white);
+  margin-bottom: 0.55rem;
+}
+
+.trail-card p {
+  color: #c2cdd6;
+  font-size: 0.95rem;
+}
+
+.trail-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.trail-stack span {
+  font-family: var(--font-mono);
+  font-size: 0.73rem;
+  padding: 0.24rem 0.58rem;
+  background: #061013;
+  color: var(--neon-green);
+  border: 1px solid rgba(55, 253, 118, 0.25);
+  border-radius: 4px;
+}
+
+/* ==========================================================================
+   INTERACTIVE AUTONOMOUS WORKFLOW SIMULATOR (n8n + AI + Cloud + ERP)
+   ========================================================================== */
+.workflow-box {
+  background: linear-gradient(145deg, #0a171a 0%, #050d10 100%);
+  border: 2px solid rgba(55, 253, 118, 0.45);
+  clip-path: polygon(0 0, calc(100% - 26px) 0, 100% 26px, 100% 100%, 26px 100%, 0 calc(100% - 26px));
+  padding: 2.4rem;
+  box-shadow: 0 0 40px rgba(0, 255, 156, 0.12);
+}
+
+.workflow-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  padding-bottom: 1.2rem;
+  border-bottom: 1px solid rgba(55, 253, 118, 0.2);
+}
+
+.workflow-status {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--neon-green);
+}
+
+.workflow-nodes {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1rem;
+  align-items: stretch;
+  position: relative;
+}
+
+.wf-node {
+  background: #0e1d21;
+  border: 1px solid rgba(0, 183, 215, 0.38);
+  padding: 1.15rem 0.95rem;
+  border-radius: 10px;
+  position: relative;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+}
+
+.wf-node.active-pulse {
+  border-color: var(--neon-green);
+  box-shadow: 0 0 22px rgba(55, 253, 118, 0.55);
+  transform: translateY(-4px) scale(1.02);
+}
+
+.wf-step {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--neon-cyan-bright);
+  display: block;
+  margin-bottom: 0.35rem;
+}
+
+.wf-title {
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--text-white);
+  margin-bottom: 0.35rem;
+}
+
+.wf-meta {
+  font-size: 0.76rem;
+  color: var(--text-muted);
+}
+
+.workflow-console {
+  margin-top: 1.6rem;
+  background: #03080a;
+  border: 1px solid #182b30;
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: #93f8b3;
+  min-height: 74px;
+  display: flex;
+  align-items: center;
+}
+
+/* ==========================================================================
+   FILTERABLE HEXAGONAL TECH ARSENAL (EW ACADEMY COURSE CARD STYLE)
+   ========================================================================== */
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-bottom: 2.6rem;
+}
+
+.filter-btn {
+  background: #0a1518;
+  border: 1px solid #22383e;
+  color: var(--text-main);
+  font-family: var(--font-display);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  padding: 0.65rem 1.2rem;
+  cursor: pointer;
+  clip-path: polygon(0 0, calc(100% - 11px) 0, 100% 11px, 100% 100%, 11px 100%, 0 calc(100% - 11px));
+  transition: all 0.22s ease;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background: var(--neon-green);
+  color: #000000;
+  border-color: var(--neon-green);
+  box-shadow: 0 0 16px rgba(55, 253, 118, 0.45);
+}
+
+.arsenal-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.35rem;
+}
+
+/* Chamfered Hexagonal Card (.hexagonal-card-4 tribute) */
+.hex-card {
+  position: relative;
+  padding: 1.5px;
+  background: linear-gradient(145deg, var(--neon-green) 0%, rgba(0, 183, 215, 0.5) 100%);
+  clip-path: polygon(0 0, calc(100% - 18px) 0, 100% 18px, 100% 100%, 18px 100%, 0 calc(100% - 18px));
+  transition: transform 0.25s ease, filter 0.25s ease;
+}
+
+.hex-card:hover {
+  transform: translateY(-5px);
+  filter: drop-shadow(0 0 14px rgba(55, 253, 118, 0.35));
+}
+
+.hex-card.hidden {
+  display: none;
+}
+
+.hex-card-inner {
+  background: var(--bg-card);
+  height: 100%;
+  padding: 1.35rem;
+  clip-path: polygon(0 0, calc(100% - 17px) 0, 100% 17px, 100% 100%, 17px 100%, 0 calc(100% - 17px));
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.hex-badge-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.target-badge {
+  width: 28px;
+  height: 28px;
+  background: var(--neon-green);
+  color: #000000;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  font-weight: 900;
+}
+
+.hex-category {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  color: var(--neon-cyan-bright);
+}
+
+.hex-card h4 {
+  font-family: var(--font-display);
+  font-size: 0.98rem;
+  color: var(--text-white);
+}
+
+.hex-card p {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+/* ==========================================================================
+   SETFLOW.TECH FEATURED VENTURE PORTAL (ZERO SETFLOW VISUALS — 100% EW NEON)
+   ========================================================================== */
+.setflow-portal {
+  position: relative;
+  background: radial-gradient(circle at 85% 20%, rgba(55, 253, 118, 0.16) 0%, rgba(12, 22, 24, 0.96) 55%);
+  border: 2px solid var(--neon-green);
+  clip-path: polygon(0 0, calc(100% - 32px) 0, 100% 32px, 100% 100%, 32px 100%, 0 calc(100% - 32px));
+  padding: 3rem;
+  box-shadow: 0 0 45px rgba(55, 253, 118, 0.18);
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.setflow-domain-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--neon-green);
+  color: #050d10;
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: 0.75rem;
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  letter-spacing: 0.08em;
+  margin-bottom: 1rem;
+}
+
+.setflow-portal h3 {
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 2.8vw, 2.3rem);
+  color: var(--text-white);
+  margin-bottom: 0.9rem;
+  text-transform: uppercase;
+}
+
+.setflow-pillars {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.sf-pillar {
+  background: rgba(5, 13, 16, 0.78);
+  border-left: 3px solid var(--neon-green);
+  padding: 0.85rem 1rem;
+}
+
+.sf-pillar strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  color: var(--neon-green);
+  margin-bottom: 0.25rem;
+}
+
+.sf-pillar span {
+  font-size: 0.83rem;
+  color: #c7d2da;
+}
+
+.setflow-artwork {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* ==========================================================================
+   EXPERIENCE TIMELINE (EW ACADEMY 01-04 ZIG-ZAG NUMERALS)
+   ========================================================================== */
+.journey-list {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.journey-row {
+  display: grid;
+  grid-template-columns: 130px 1fr;
+  gap: 2rem;
+  align-items: start;
+  background: rgba(16, 28, 31, 0.72);
+  border: 1px solid rgba(55, 253, 118, 0.22);
+  padding: 2.2rem;
+  clip-path: polygon(0 0, calc(100% - 22px) 0, 100% 22px, 100% 100%, 22px 100%, 0 calc(100% - 22px));
+  transition: border-color 0.3s ease, transform 0.3s ease;
+}
+
+.journey-row:hover {
+  border-color: var(--neon-green);
+  transform: translateX(6px);
+}
+
+.journey-num {
+  font-family: var(--font-display);
+  font-size: 3.8rem;
+  font-weight: 900;
+  line-height: 1;
+  color: transparent;
+  -webkit-text-stroke: 2px var(--neon-green);
+  text-shadow: 0 0 22px rgba(55, 253, 118, 0.28);
+}
+
+.journey-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.journey-role {
+  font-family: var(--font-display);
+  font-size: 1.22rem;
+  color: var(--neon-green);
+}
+
+.journey-company {
+  color: var(--text-white);
+  font-weight: 700;
+}
+
+.journey-period {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--neon-cyan-bright);
+  background: rgba(0, 183, 215, 0.12);
+  padding: 0.25rem 0.65rem;
+  border-radius: 4px;
+}
+
+.journey-bullets {
+  list-style: none;
+  display: grid;
+  gap: 0.5rem;
+  margin-top: 0.8rem;
+}
+
+.journey-bullets li {
+  position: relative;
+  padding-left: 1.35rem;
+  font-size: 0.93rem;
+  color: #cdd6de;
+}
+
+.journey-bullets li::before {
+  content: '▹';
+  position: absolute;
+  left: 0;
+  color: var(--neon-green);
+  font-weight: bold;
+}
+
+/* ==========================================================================
+   BIO & PORTAL RING PORTRAIT (EW ACADEMY TESTIMONIAL/BIO PORTAL STYLE)
+   ========================================================================== */
+.bio-grid {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 3.5rem;
+  align-items: center;
+}
+
+.portal-avatar-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.bubbling-portal-ring {
+  position: relative;
+  width: 330px;
+  height: 330px;
+  border-radius: 50%;
+  padding: 10px;
+  background: conic-gradient(from 0deg, #37fd76, #b7ff00, #00b7d7, #08ac39, #37fd76);
+  box-shadow: 0 0 38px rgba(55, 253, 118, 0.55), inset 0 0 25px rgba(55, 253, 118, 0.6);
+  animation: spinPortalGlow 14s linear infinite;
+}
+
+@keyframes spinPortalGlow {
+  0% { filter: hue-rotate(0deg); }
+  50% { filter: hue-rotate(18deg); }
+  100% { filter: hue-rotate(0deg); }
+}
+
+.portal-photo-mask {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  overflow: hidden;
+  background: var(--bg-root);
+  border: 4px solid #050d10;
+  position: relative;
+}
+
+.portal-photo-mask img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  transition: opacity 0.4s ease, transform 0.5s ease;
+}
+
+.portal-photo-mask img.avatar-alt {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  background: #071418;
+  object-fit: contain;
+  padding: 0.4rem;
+}
+
+.portal-photo-mask.show-svg img.avatar-real {
+  opacity: 0;
+}
+
+.portal-photo-mask.show-svg img.avatar-alt {
+  opacity: 1;
+}
+
+.dimension-switch-btn {
+  background: #0b191d;
+  border: 1px solid var(--neon-green);
+  color: var(--neon-green);
+  font-family: var(--font-display);
+  font-size: 0.73rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.55rem 1.1rem;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.dimension-switch-btn:hover {
+  background: var(--neon-green);
+  color: #050d10;
+  box-shadow: 0 0 15px rgba(55, 253, 118, 0.55);
+}
+
+.bio-content h3 {
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 2.8vw, 2.25rem);
+  color: var(--text-white);
+  margin-bottom: 1rem;
+}
+
+.bio-content p {
+  color: #cbd5dd;
+  margin-bottom: 1rem;
+  font-size: 0.98rem;
+}
+
+.certs-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1.4rem;
+}
+
+.cert-pill {
+  background: #081417;
+  border: 1px solid rgba(55, 253, 118, 0.35);
+  padding: 0.42rem 0.85rem;
+  border-radius: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: #dfffe9;
+}
+
+/* ==========================================================================
+   CONTACT CTA CARD (EW ACADEMY #37FD76 HIGH-CONTRAST CARD TRIBUTE) & FOOTER
+   ========================================================================== */
+.contact-neon-card {
+  background: var(--neon-green);
+  color: #050d10;
+  border: 2px solid #a3bac6;
+  clip-path: polygon(0 0, calc(100% - 30px) 0, 100% 30px, 100% 100%, 30px 100%, 0 calc(100% - 30px));
+  padding: 3.2rem 2.5rem;
+  text-align: center;
+  max-width: 920px;
+  margin: 0 auto;
+  box-shadow: 0 0 50px rgba(55, 253, 118, 0.32);
+}
+
+.contact-neon-card h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.7rem, 3.2vw, 2.5rem);
+  font-weight: 900;
+  text-transform: uppercase;
+  color: #050d10;
+  margin-bottom: 0.85rem;
+}
+
+.contact-neon-card p {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #0a2016;
+  max-width: 640px;
+  margin: 0 auto 2rem;
+}
+
+.contact-links-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.9rem;
+}
+
+.btn-contact-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.9rem 1.55rem;
+  border-radius: 999px;
+  background: #050d10;
+  color: var(--text-white);
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  transition: transform 0.22s ease, background 0.22s ease, color 0.22s ease;
+}
+
+.btn-contact-pill:hover {
+  background: #ffffff;
+  color: #050d10;
+  transform: translateY(-3px);
+}
+
+.site-footer {
+  background: #000000;
+  border-top: 1px solid #162226;
+  padding: 2.5rem 0;
+  position: relative;
+  z-index: 6;
+}
+
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+}
+
+.footer-copy {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+/* ==========================================================================
+   SCROLL REVEAL ANIMATIONS (AOS-INSPIRED)
+   ========================================================================== */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ==========================================================================
+   RESPONSIVE BREAKPOINTS
+   ========================================================================== */
+@media (max-width: 1024px) {
+  .hero-grid,
+  .setflow-portal,
+  .bio-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .arsenal-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .workflow-nodes {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-visual-stage {
+    order: -1;
+    max-width: 430px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-links {
+    position: fixed;
+    top: 78px;
+    left: 0;
+    right: 0;
+    background: #081317;
+    border-bottom: 2px solid var(--neon-green);
+    flex-direction: column;
+    padding: 1.5rem;
+    gap: 1.1rem;
+    transform: translateY(-130%);
+    opacity: 0;
+    pointer-events: none;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+  }
+
+  .nav-links.open {
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .mobile-toggle {
+    display: inline-flex;
+  }
+
+  .nav-actions .btn-wrapper-cyan {
+    display: none;
+  }
+
+  .metrics-grid,
+  .trails-grid,
+  .setflow-pillars {
+    grid-template-columns: 1fr;
+  }
+
+  .journey-row {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+
+  .journey-num {
+    font-size: 2.6rem;
+  }
+
+  .bubbling-portal-ring {
+    width: 265px;
+    height: 265px;
+  }
+}
+
+@media (max-width: 520px) {
+  .arsenal-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .setflow-portal,
+  .contact-neon-card {
+    padding: 1.85rem 1.35rem;
+  }
+}

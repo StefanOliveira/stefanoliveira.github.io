@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 320" fill="none">
+  <defs>
+    <radialGradient id="botAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#37FD76" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#050D10" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="botGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <circle cx="180" cy="155" r="135" fill="url(#botAura)"/>
+
+  <!-- Brazilian Mandacaru Cyber-Cactus (Left Flora) -->
+  <g stroke="#37FD76" stroke-width="2">
+    <path d="M56 285 V178 C56 168 70 168 70 178 V285 Z" fill="#0A2B22"/>
+    <path d="M56 226 H40 C33 226 32 218 32 208 V192 C32 185 42 185 42 192 V214 H56" fill="#0A2B22"/>
+    <path d="M70 212 H84 C91 212 92 204 92 195 V180 C92 173 82 173 82 180 V200 H70" fill="#0A2B22"/>
+    <!-- Cactus Blossom -->
+    <circle cx="63" cy="166" r="5" fill="#B7FF00" stroke="none"/>
+  </g>
+
+  <!-- Bioluminescent Ipê / Tropical Branch (Right Flora) -->
+  <g>
+    <path d="M302 285 Q296 235 316 190" stroke="#1E5245" stroke-width="5" stroke-linecap="round"/>
+    <path d="M304 238 Q284 218 278 205" stroke="#1E5245" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="318" cy="184" r="14" fill="#37FD76" fill-opacity="0.28" stroke="#37FD76" stroke-width="1.5"/>
+    <circle cx="306" cy="176" r="10" fill="#B7FF00" fill-opacity="0.35"/>
+    <circle cx="276" cy="200" r="11" fill="#00B7D7" fill-opacity="0.3" stroke="#00B7D7" stroke-width="1.5"/>
+  </g>
+
+  <!-- Workflow Energy Cables -->
+  <g stroke="#37FD76" stroke-width="2.2" stroke-dasharray="6 4" filter="url(#botGlow)">
+    <path d="M96 104 Q132 115 144 140"/>
+    <path d="M266 104 Q230 115 216 140"/>
+  </g>
+
+  <!-- Floating API Nodes -->
+  <g filter="url(#botGlow)">
+    <circle cx="84" cy="96" r="20" fill="#071519" stroke="#37FD76" stroke-width="2"/>
+    <text x="84" y="100" text-anchor="middle" fill="#37FD76" font-family="Orbitron, monospace" font-weight="700" font-size="9">n8n</text>
+
+    <circle cx="276" cy="96" r="20" fill="#071519" stroke="#00B7D7" stroke-width="2"/>
+    <text x="276" y="100" text-anchor="middle" fill="#00B7D7" font-family="Orbitron, monospace" font-weight="700" font-size="9">LLM</text>
+  </g>
+
+  <!-- Main Multi-Arm Automation Mech Bot -->
+  <g filter="url(#botGlow)">
+    <!-- Mechanical Articulated Arms -->
+    <path d="M132 172 L104 156 L92 130" stroke="#00B7D7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="104" cy="156" r="4.5" fill="#37FD76"/>
+    <path d="M228 172 L256 156 L268 130" stroke="#00B7D7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="256" cy="156" r="4.5" fill="#37FD76"/>
+
+    <!-- Head / Chassis -->
+    <polygon points="148,118 212,118 228,134 228,196 212,212 148,212 132,196 132,134" fill="#0B1A1E" stroke="#37FD76" stroke-width="2.5"/>
+    <!-- Brain Dome -->
+    <path d="M154 118 C154 96 206 96 206 118" fill="#10282E" stroke="#00B7D7" stroke-width="2"/>
+    <circle cx="180" cy="98" r="5" fill="#B7FF00"/>
+
+    <!-- Face Screen -->
+    <rect x="144" y="134" width="72" height="42" rx="8" fill="#040A0C" stroke="#00B7D7" stroke-width="1.6"/>
+    <rect x="156" y="147" width="14" height="10" rx="3" fill="#37FD76"/>
+    <rect x="190" y="147" width="14" height="10" rx="3" fill="#37FD76"/>
+    <path d="M170 166 H190" stroke="#B7FF00" stroke-width="2.5" stroke-linecap="round"/>
+
+    <!-- Chest Core -->
+    <circle cx="180" cy="194" r="9" fill="#050D10" stroke="#37FD76" stroke-width="2"/>
+    <circle cx="180" cy="194" r="4" fill="#00B7D7"/>
+
+    <!-- Thruster Flame -->
+    <path d="M166 214 L180 242 L194 214 Z" fill="#37FD76" fill-opacity="0.7"/>
+    <ellipse cx="180" cy="264" rx="42" ry="8" fill="#37FD76" fill-opacity="0.25"/>
+  </g>
+
+  <line x1="28" y1="285" x2="332" y2="285" stroke="#37FD76" stroke-opacity="0.4" stroke-width="2"/>
+</svg>

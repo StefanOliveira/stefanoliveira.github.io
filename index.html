@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carlos Stefan (Stefan Oliveira) | Automação, Cloud, IA &amp; Sistemas</title>
+  <meta name="description" content="Portfólio de Carlos Stefan de Oliveira da Costa — Especialista de Sistemas na Sensedia e fundador da Setflow. Automação com n8n, Node.js, APIs REST, Cloud (AWS/Azure), NetSuite, Atlassian e IA Aplicada." />
+  <meta name="author" content="Carlos Stefan de Oliveira da Costa" />
+  <meta name="theme-color" content="#050d10" />
+
+  <!-- Open Graph / GitHub Pages Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://stefanoliveira.github.io/" />
+  <meta property="og:title" content="Carlos Stefan | Automação Inteligente, Cloud, IA &amp; Sistemas" />
+  <meta property="og:description" content="Transformando processos manuais em fluxos autônomos com n8n, Node.js, APIs REST, Cloud AWS/Azure, Oracle NetSuite e Inteligência Artificial." />
+  <meta property="og:image" content="https://stefanoliveira.github.io/assets/profile.jpg" />
+
+  <!-- Icons -->
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+
+  <!-- Google Fonts: Orbitron (EW Academy Display) + Open Sans + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Open+Sans:wght@400;600;700&family=Orbitron:wght@500;700;800;900&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Scroll Portal Beam -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Bioluminescent Cyber Particle Network -->
+  <canvas id="portal-canvas" aria-hidden="true"></canvas>
+
+  <!-- Top Neon Liquid Portal Splatter SVG (EW Academy Aesthetic Motif) -->
+  <div class="top-slime-splatter" aria-hidden="true">
+    <svg viewBox="0 0 1600 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="slimeTopGrad" x1="50%" y1="0%" x2="50%" y2="100%">
+          <stop offset="0%" stop-color="#37FD76" stop-opacity="0.48"/>
+          <stop offset="55%" stop-color="#08AC39" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#050D10" stop-opacity="0"/>
+        </linearGradient>
+      </defs>
+      <path d="M0,0 H1600 V85 C1510,120 1465,65 1390,115 C1315,165 1290,245 1235,235 C1180,225 1175,115 1095,125 C1015,135 985,280 915,270 C845,260 850,140 770,145 C690,150 660,250 595,240 C530,230 515,110 430,118 C345,126 310,235 245,220 C180,205 170,95 95,105 C40,112 20,145 0,130 Z" fill="url(#slimeTopGrad)"/>
+      <circle cx="245" cy="252" r="9" fill="#37FD76" fill-opacity="0.35"/>
+      <circle cx="915" cy="298" r="11" fill="#37FD76" fill-opacity="0.32"/>
+      <circle cx="1235" cy="264" r="8" fill="#B7FF00" fill-opacity="0.35"/>
+    </svg>
+  </div>
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="#topo" class="brand-logo" aria-label="Carlos Stefan - Início">
+        <img src="assets/logo.svg" alt="Logotipo Stefan Oliveira" width="195" height="44" />
+      </a>
+
+      <nav aria-label="Navegação Principal">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#dimensoes">Trilhas</a></li>
+          <li><a href="#automacao-live">Fluxo IA</a></li>
+          <li><a href="#arsenal">Stack</a></li>
+          <li><a href="#setflow">Setflow</a></li>
+          <li><a href="#trajetoria">Trajetória</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <span class="btn-wrapper btn-wrapper-cyan">
+          <a href="https://setflow.tech/" target="_blank" rel="noopener noreferrer" class="btn-hex btn-hex-sm btn-hex-white">
+            Setflow.tech ↗
+          </a>
+        </span>
+        <span class="btn-wrapper">
+          <a href="#contato" class="btn-hex btn-hex-sm">
+            Conectar
+          </a>
+        </span>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Abrir menu" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="topo">
+    <!-- ==================== HERO SECTION + SVG PARALLAX BIOME ==================== -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow-badge">
+            <span class="pulse-dot"></span>
+            <span>SYSTEMS SPECIALIST @ SENSEDIA · FOUNDER @ SETFLOW.TECH</span>
+          </div>
+
+          <h1 class="hero-title">
+            Transformo processos manuais em <span class="text-neon">ecossistemas autônomos</span> com <span class="text-cyan">IA, Cloud &amp; Código</span>.
+          </h1>
+
+          <p class="hero-subtitle">
+            Olá, sou <strong>Carlos Stefan</strong>. Há mais de <strong>12 anos em tecnologia</strong>, conecto ERPs corporativos (<strong>Oracle NetSuite</strong>), <strong>Node.js &amp; APIs REST</strong>, workflows em <strong>n8n</strong>, infraestrutura <strong>AWS / Azure</strong> e <strong>Agentes de IA</strong> para operações que escalam sem atrito.
+          </p>
+
+          <div class="hero-tags" aria-label="Principais tecnologias">
+            <span class="tech-chip">JavaScript / Node.js</span>
+            <span class="tech-chip">n8n &amp; Make</span>
+            <span class="tech-chip">Claude · GPT · Gemini · OpenCode</span>
+            <span class="tech-chip">AWS &amp; Azure</span>
+            <span class="tech-chip">SuiteScript / NetSuite</span>
+            <span class="tech-chip">Atlassian Jira &amp; JSM</span>
+            <span class="tech-chip">PostgreSQL &amp; SQL</span>
+          </div>
+
+          <div class="hero-cta-group">
+            <span class="btn-wrapper">
+              <a href="#setflow" class="btn-hex">
+                Explorar Soluções &amp; Setflow
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6">
+                  <path d="M5 12h14M13 5l7 7-7 7"/>
+                </svg>
+              </a>
+            </span>
+
+            <span class="btn-wrapper btn-wrapper-cyan">
+              <a href="https://github.com/StefanOliveira" target="_blank" rel="noopener noreferrer" class="btn-hex btn-hex-white">
+                GitHub
+              </a>
+            </span>
+          </div>
+        </div>
+
+        <!-- Hero Right: 3D Tilt Interdimensional Character Card -->
+        <div class="hero-visual-stage reveal">
+          <div class="portal-card-frame" id="hero-tilt-card">
+            <div class="portal-card-inner">
+              <img
+                src="assets/character-stefan.svg"
+                alt="Ilustração SVG Cyber-Stefan diante de portal interdimensional verde com drone de IA e vegetação tropical bioluminescente"
+                class="character-hero-img"
+                width="520"
+                height="520"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- MULTI-LAYER SVG PARALLAX BRAZILIAN CYBER-FLORA & CHARACTER BIOME -->
+      <div class="parallax-biome" aria-hidden="true">
+        <!-- Layer 1 (Deep Horizon: Cyber Serra & Portal Ring - slow speed) -->
+        <div class="biome-layer" data-parallax-speed="0.22" data-mouse-depth="-10">
+          <svg viewBox="0 0 1600 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0 220 L0 142 Q180 75 370 135 T760 112 T1160 138 T1600 98 L1600 220 Z" fill="#071519" stroke="#00B7D7" stroke-opacity="0.28" stroke-width="1.5"/>
+            <!-- Distant Araucárias Silhouettes (Vegetação Típica Brasileira) -->
+            <g opacity="0.65" stroke="#00B7D7" stroke-width="2" stroke-linecap="round">
+              <line x1="210" y1="138" x2="210" y2="86"/>
+              <path d="M188 90 Q210 99 232 90" fill="none" stroke="#37FD76"/>
+              <path d="M195 102 Q210 108 225 102" fill="none"/>
+
+              <line x1="1290" y1="134" x2="1290" y2="74"/>
+              <path d="M1264 78 Q1290 89 1316 78" fill="none" stroke="#37FD76"/>
+              <path d="M1272 92 Q1290 100 1308 92" fill="none"/>
+            </g>
+          </svg>
+        </div>
+
+        <!-- Layer 2 (Midground: Palmeiras Tropicais, Ipê Bioluminescente, Mandacaru & Flying AI Rover) -->
+        <div class="biome-layer" data-parallax-speed="0.12" data-mouse-depth="18">
+          <svg viewBox="0 0 1600 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0 220 L0 168 Q260 118 540 162 T1080 148 T1600 164 L1600 220 Z" fill="#081C20" stroke="#37FD76" stroke-opacity="0.35" stroke-width="1.6"/>
+
+            <!-- Left Tropical Coqueiro / Palmeira swaying -->
+            <g class="sway-slow">
+              <path d="M118 182 Q108 128 126 78" stroke="#184E42" stroke-width="5" stroke-linecap="round"/>
+              <path d="M126 78 Q92 72 76 92" stroke="#37FD76" stroke-width="2.6" stroke-linecap="round"/>
+              <path d="M126 78 Q98 56 80 62" stroke="#B7FF00" stroke-width="2.2" stroke-linecap="round"/>
+              <path d="M126 78 Q154 58 172 68" stroke="#37FD76" stroke-width="2.6" stroke-linecap="round"/>
+              <path d="M126 78 Q160 76 170 96" stroke="#00B7D7" stroke-width="2.4" stroke-linecap="round"/>
+            </g>
+
+            <!-- Mid-Left Mandacaru Cyber Cactus -->
+            <g class="sway-fast" stroke="#37FD76" stroke-width="1.8">
+              <path d="M352 174 V112 C352 105 362 105 362 112 V174 Z" fill="#0A2B22"/>
+              <path d="M352 144 H340 C335 144 335 138 335 126 V118" fill="none" stroke-width="3" stroke-linecap="round"/>
+              <path d="M362 136 H374 C379 136 379 130 379 120 V110" fill="none" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="357" cy="103" r="3.5" fill="#B7FF00" stroke="none"/>
+            </g>
+
+            <!-- Explorer Mini-Droid Character Walking Along the Ridge -->
+            <g class="sway-slow" transform="translate(765, 118)">
+              <line x1="18" y1="8" x2="18" y2="0" stroke="#00B7D7" stroke-width="2"/>
+              <circle cx="18" cy="0" r="3" fill="#37FD76"/>
+              <rect x="4" y="8" width="28" height="20" rx="7" fill="#061317" stroke="#37FD76" stroke-width="2"/>
+              <circle cx="13" cy="18" r="2.6" fill="#37FD76"/>
+              <circle cx="23" cy="18" r="2.6" fill="#37FD76"/>
+              <ellipse cx="18" cy="33" rx="11" ry="3" fill="#00B7D7" fill-opacity="0.5"/>
+            </g>
+
+            <!-- Right Bioluminescent Ipê Tree -->
+            <g class="sway-fast">
+              <path d="M1445 180 Q1438 134 1456 96" stroke="#1E5245" stroke-width="5" stroke-linecap="round"/>
+              <path d="M1447 135 Q1425 118 1418 106" stroke="#1E5245" stroke-width="3.2" stroke-linecap="round"/>
+              <circle cx="1458" cy="88" r="18" fill="#37FD76" fill-opacity="0.24" stroke="#37FD76" stroke-width="1.5"/>
+              <circle cx="1442" cy="80" r="12" fill="#B7FF00" fill-opacity="0.32"/>
+              <circle cx="1415" cy="102" r="13" fill="#00B7D7" fill-opacity="0.28" stroke="#00B7D7" stroke-width="1.3"/>
+            </g>
+          </svg>
+        </div>
+
+        <!-- Layer 3 (Foreground Silhouette: Costelas-de-Adão, Samambaias & Neon Circuit Grass) -->
+        <div class="biome-layer" data-parallax-speed="0.04" data-mouse-depth="30">
+          <svg viewBox="0 0 1600 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0 220 L0 192 Q320 168 640 190 T1280 184 T1600 190 L1600 220 Z" fill="#061115"/>
+            <!-- Left Foreground Monstera & Bromélia Foliage -->
+            <g class="sway-fast">
+              <path d="M0 220 C24 176, 62 152, 96 154 C84 172, 66 182, 54 184 C74 184, 98 176, 114 186 C92 204, 52 216, 0 220 Z" fill="#0A2E24" stroke="#37FD76" stroke-width="1.8"/>
+              <path d="M36 220 Q68 182 108 164" stroke="#B7FF00" stroke-width="1.8" stroke-linecap="round"/>
+            </g>
+            <!-- Right Foreground Monstera & Samambaia Foliage -->
+            <g class="sway-slow">
+              <path d="M1600 220 C1576 174, 1534 150, 1498 152 C1512 170, 1530 180, 1544 184 C1522 184, 1496 176, 1480 188 C1504 205, 1546 216, 1600 220 Z" fill="#0A2E24" stroke="#37FD76" stroke-width="1.8"/>
+              <path d="M1562 220 Q1528 182 1488 164" stroke="#00B7D7" stroke-width="1.8" stroke-linecap="round"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== METRICS COUNTER BAR ==================== -->
+    <section class="metrics-strip" aria-label="Indicadores de Carreira">
+      <div class="container metrics-grid">
+        <div class="metric-item reveal">
+          <div class="metric-number" data-counter-target="12" data-counter-prefix="+">+12</div>
+          <div class="metric-label">Anos em TI &amp; Sistemas</div>
+        </div>
+        <div class="metric-item reveal">
+          <div class="metric-number" data-counter-target="4" data-counter-prefix="+">+4</div>
+          <div class="metric-label">Anos na Sensedia (APIs &amp; ERP)</div>
+        </div>
+        <div class="metric-item reveal">
+          <div class="metric-number" data-counter-target="25" data-counter-prefix="+">+25</div>
+          <div class="metric-label">Ferramentas Cloud, IA &amp; Dev</div>
+        </div>
+        <div class="metric-item reveal">
+          <div class="metric-number" data-counter-target="24" data-counter-suffix="/7">24/7</div>
+          <div class="metric-label">Fluxos Autônomos em Produção</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4 SPECIALTY TRAILS (EW ACADEMY GLOWING TRAILS) ==================== -->
+    <section class="section" id="dimensoes">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">// Escolha a linha do tempo tecnológica</span>
+          <h2 class="section-title">Quatro Pilares de <span class="text-neon">Engenharia &amp; Automação</span></h2>
+          <p class="section-desc">
+            Entendo o problema de negócio antes da ferramenta: levanto requisitos, desenho arquiteturas enxutas e entrego automações fáceis de escalar e manter.
+          </p>
+        </div>
+
+        <div class="trails-grid">
+          <!-- Trail 1: Automação & Integrações -->
+          <article class="trail-card reveal">
+            <div>
+              <div class="trail-top">
+                <div class="trail-icon-box" aria-hidden="true">
+                  <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#37FD76" stroke-width="2">
+                    <circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="12" cy="18" r="3"/>
+                    <path d="M8.5 7.5L10.8 15.3M15.5 7.5L13.2 15.3M9 6h6"/>
+                  </svg>
+                </div>
+                <span class="trail-pill pill-green">Automação &amp; iPaaS</span>
+              </div>
+              <h3 style="margin-top:1.1rem;">Orquestração de Fluxos &amp; APIs</h3>
+              <p>
+                Desenvolvimento de pipelines autônomos do zero em <strong>n8n</strong> e <strong>Make</strong>, integrando ERPs, CRMs, portais de atendimento, webhooks e bancos de dados para eliminar gargalos operacionais.
+              </p>
+            </div>
+            <div class="trail-stack">
+              <span>n8n</span>
+              <span>Make</span>
+              <span>REST APIs</span>
+              <span>Webhooks</span>
+              <span>Postman</span>
+            </div>
+          </article>
+
+          <!-- Trail 2: IA Aplicada & Governança -->
+          <article class="trail-card reveal">
+            <div>
+              <div class="trail-top">
+                <div class="trail-icon-box" aria-hidden="true">
+                  <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#FF2244" stroke-width="2">
+                    <path d="M12 2a4 4 0 0 1 4 4v1a3 3 0 0 1 3 3v2a3 3 0 0 1-3 3v1a4 4 0 0 1-8 0v-1a3 3 0 0 1-3-3v-2a3 3 0 0 1 3-3V6a4 4 0 0 1 4-4z"/>
+                    <circle cx="9.5" cy="10.5" r="1"/><circle cx="14.5" cy="10.5" r="1"/>
+                  </svg>
+                </div>
+                <span class="trail-pill pill-red">IA Aplicada &amp; Governança</span>
+              </div>
+              <h3 style="margin-top:1.1rem;">Agentes Inteligentes &amp; AI Ops</h3>
+              <p>
+                Uso prático e governança corporativa de LLMs (<strong>Claude, ChatGPT, Gemini, NotebookLM e OpenCode</strong>) para agentes de atendimento, classificação documental, código assistido e conformidade com LGPD.
+              </p>
+            </div>
+            <div class="trail-stack">
+              <span>Claude</span>
+              <span>ChatGPT</span>
+              <span>Gemini</span>
+              <span>OpenCode</span>
+              <span>NotebookLM</span>
+              <span>AI Governance</span>
+            </div>
+          </article>
+
+          <!-- Trail 3: Linguagens, Código & ERP/Atlassian -->
+          <article class="trail-card reveal">
+            <div>
+              <div class="trail-top">
+                <div class="trail-icon-box" aria-hidden="true">
+                  <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#B7FF00" stroke-width="2">
+                    <polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/><line x1="14" y1="4" x2="10" y2="20"/>
+                  </svg>
+                </div>
+                <span class="trail-pill pill-lime">Código, ERP &amp; Atlassian</span>
+              </div>
+              <h3 style="margin-top:1.1rem;">JavaScript, Node.js &amp; Sistemas Core</h3>
+              <p>
+                Construção de microsserviços e integrações com <strong>Node.js / Express.js</strong>, customizações em <strong>SuiteScript (JavaScript)</strong> no <strong>Oracle NetSuite</strong>, consultas SQL avançadas e gestão completa de <strong>Jira, JSM e Confluence</strong>.
+              </p>
+            </div>
+            <div class="trail-stack">
+              <span>JavaScript (ES6+)</span>
+              <span>Node.js</span>
+              <span>Express.js</span>
+              <span>SuiteScript</span>
+              <span>PostgreSQL / SQL</span>
+              <span>Jira &amp; JSM</span>
+            </div>
+          </article>
+
+          <!-- Trail 4: Cloud Computing & Cibersegurança -->
+          <article class="trail-card reveal">
+            <div>
+              <div class="trail-top">
+                <div class="trail-icon-box" aria-hidden="true">
+                  <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#FFEA00" stroke-width="2">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                    <path d="M9 12l2 2 4-4"/>
+                  </svg>
+                </div>
+                <span class="trail-pill pill-gold">Cloud &amp; DevSecOps</span>
+              </div>
+              <h3 style="margin-top:1.1rem;">Arquitetura Cloud, Linux &amp; Segurança</h3>
+              <p>
+                Administração de ambientes <strong>AWS</strong> (EC2, Lambda, S3, VPC, RDS, DynamoDB, SNS) e <strong>Microsoft Azure</strong>, containers <strong>Docker / Linux</strong>, Google Workspace e proteção perimétrica com <strong>FortiGate / pfSense</strong>.
+              </p>
+            </div>
+            <div class="trail-stack">
+              <span>AWS</span>
+              <span>Microsoft Azure</span>
+              <span>Linux &amp; Docker</span>
+              <span>FortiGate</span>
+              <span>Google Workspace</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== LIVE INTERACTIVE WORKFLOW SIMULATOR ==================== -->
+    <section class="section section-alt" id="automacao-live">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">// Arquitetura em tempo real</span>
+          <h2 class="section-title">Pipeline Autônomo <span class="text-neon">n8n + Node.js + IA</span></h2>
+          <p class="section-desc">
+            Veja na prática como conecto eventos de negócio, modelos de linguagem, ERPs e nuvem em um único fluxo auditável.
+          </p>
+        </div>
+
+        <div class="workflow-box reveal">
+          <div class="workflow-toolbar">
+            <div class="workflow-status">
+              <span class="pulse-dot"></span>
+              <span>RUNTIME: n8n + Node.js + LLM Orchestrator</span>
+            </div>
+            <span class="btn-wrapper">
+              <button type="button" class="btn-hex btn-hex-sm" id="run-workflow-btn">
+                ▶ Disparar Fluxo Autônomo
+              </button>
+            </span>
+          </div>
+
+          <div class="workflow-nodes" aria-label="Etapas do fluxo automatizado">
+            <div class="wf-node">
+              <span class="wf-step">NODE 01 · TRIGGER</span>
+              <div class="wf-title">Webhook / REST API</div>
+              <div class="wf-meta">Recebe evento de CRM, WhatsApp ou Portal JSM</div>
+            </div>
+            <div class="wf-node">
+              <span class="wf-step">NODE 02 · ENGINE</span>
+              <div class="wf-title">n8n &amp; Node.js</div>
+              <div class="wf-meta">Valida payload, aplica regras JS e trata exceções</div>
+            </div>
+            <div class="wf-node">
+              <span class="wf-step">NODE 03 · AI AGENT</span>
+              <div class="wf-title">Claude / GPT / Gemini</div>
+              <div class="wf-meta">Extrai dados, resume contexto e aplica governança</div>
+            </div>
+            <div class="wf-node">
+              <span class="wf-step">NODE 04 · CORE ERP</span>
+              <div class="wf-title">NetSuite &amp; Jira</div>
+              <div class="wf-meta">Executa SuiteScript, cria ticket e sincroniza acessos</div>
+            </div>
+            <div class="wf-node">
+              <span class="wf-step">NODE 05 · CLOUD</span>
+              <div class="wf-title">AWS &amp; Telemetria</div>
+              <div class="wf-meta">Persiste em S3/PostgreSQL e notifica via SNS</div>
+            </div>
+          </div>
+
+          <div class="workflow-console" id="workflow-console" role="status" aria-live="polite">
+            &gt; Sistema pronto. Clique em "Disparar Fluxo Autônomo" para inspecionar a execução ponta a ponta.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FILTERABLE HEXAGONAL TECH ARSENAL ==================== -->
+    <section class="section" id="arsenal">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">// Ferramentas do dia a dia</span>
+          <h2 class="section-title">Desbloqueie o <span class="text-neon">Arsenal Tecnológico</span></h2>
+          <p class="section-desc">
+            Stack moderna utilizada diariamente em projetos críticos de integração, desenvolvimento, nuvem e governança.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filtrar tecnologias por área">
+          <button class="filter-btn active" data-filter="all" type="button">Todos</button>
+          <button class="filter-btn" data-filter="ai-auto" type="button">IA &amp; Automação</button>
+          <button class="filter-btn" data-filter="code-data" type="button">Linguagens &amp; Dados</button>
+          <button class="filter-btn" data-filter="cloud-sec" type="button">Cloud &amp; Segurança</button>
+          <button class="filter-btn" data-filter="erp-atlassian" type="button">NetSuite &amp; Atlassian</button>
+        </div>
+
+        <div class="arsenal-grid">
+          <article class="hex-card reveal" data-category="ai-auto">
+            <div class="hex-card-inner">
+              <div class="hex-badge-row">
+                <span class="target-badge">⊕</span>
+                <span class="hex-category">Automação</span>
+              </div>
+              <h4>n8n &amp; Make</h4>
+              <p>Orquestração avançada de workflows, agentes de IA, webhooks, tratamento de filas e integrações sem fricção.</p>
+            </div>
+          </article>
+
+          <article class="hex-card reveal" data-category="code-data ai-auto">
+            <div class="hex-card-inner">
+              <div class="hex-badge-row">
+                <span class="target-badge">JS</span>
+                <span class="hex-category">Linguagem &amp; Runtime</span>
+              </div>
+              <h4>JavaScript, Node.js &amp; Express</h4>
+              <p>APIs REST, scripts de transformação de dados, middlewares, automações back-end e integrações assíncronas.</p>
+            </div>
+          </article>
+
+          <article class="hex-card reveal" data-category="ai-auto">
+            <div class="hex-card-inner">
+              <div class="hex-badge-row">
+                <span class="target-badge">AI</span>
+                <span class="hex-category">LLMs &amp; Dev AI</span>
+              </div>
+              <h4>Claude, ChatGPT, Gemini &amp; OpenCode</h4>
+              <p>Engenharia de contexto, aceleração de desenvolvimento, NotebookLM corporativo e governança segura de acessos.</p>
+            </div>
+          </article>
+
+          <article class="hex-card reveal" data-category="cloud-sec">
+            <div class="hex-card-inner">
+              <div class="hex-badge-row">
+                <span class="target-badge">☁</span>
+                <span class="hex-category">Cloud Computing</span>
+              </div>
+              <h4>Amazon Web Services (AWS)</h4>
+              <p>EC2, Lambda Serverless, S3, VPC, RDS, DynamoDB e SNS para cargas escaláveis e seguras na nuvem.</p>
+            </div>
+          </article>
+
+          <article class="hex-card reveal" data-category="erp-atlassian code-data">
+            <div class="hex-card-inner">
+              <div class="hex-badge-row">
+                <span class="target-badge">{ }</span>
+                <span class="hex-category">ERP Cloud</span>
+              </div>
+              <h4>Oracle NetSuite &amp; SuiteScript</h4>
+              <p>Sustentação global, customizações em JavaScript (SuiteScript), saved searches, relatórios e RBAC/SoD.</p>
+            </div>
+          </article>
+
+          <article class="hex-card reveal" data-category="erp-atlassian">
+            <div class="hex-card-inner">
+              <div class="hex-badge-row">
+                <span class="target-badge">⚡</span>
+                <span class="hex-category">Atlassian Suite</span>
+              </div>
+              <h4>Jira, JSM, Confluence &amp; Bitbucket</h4>
+              <p>Administração de projetos, automações nativas, portais ITSM de atendimento, workflows e bases de conhecimento.</p>
+            </div>
+          </article>
+
+          <article class="hex-card reveal" data-category="cloud-sec">
+            <div class="hex-card-inner">
+              <div class="hex-badge-row">
+                <span class="target-badge">AZ</span>
+                <span class="hex-category">Multi-Cloud &amp; SaaS</span>
+              </div>
+              <h4>Microsoft Azure &amp; Google Workspace</h4>
+              <p>Servidores em nuvem, Microsoft 365 / Intune, migrações, Drives compartilhados e políticas de identidade/MFA.</p>
+            </div>
+          </article>
+
+          <article class="hex-card reveal" data-category="code-data">
+            <div class="hex-card-inner">
+              <div class="hex-badge-row">
+                <span class="target-badge">DB</span>
+                <span class="hex-category">Bancos &amp; BI</span>
+              </div>
+              <h4>PostgreSQL, SQL Server &amp; MySQL</h4>
+              <p>Modelagem relacional, queries analíticas (DML/DQL, PL/SQL) e painéis executivos de BI com Qlik Sense.</p>
+            </div>
+          </article>
+
+          <article class="hex-card reveal" data-category="cloud-sec">
+            <div class="hex-card-inner">
+              <div class="hex-badge-row">
+                <span class="target-badge">🐧</span>
+                <span class="hex-category">Containers &amp; OS</span>
+              </div>
+              <h4>Linux, Docker, Nginx &amp; VMware</h4>
+              <p>Hardening de Red Hat, Ubuntu e Debian, conteinerização de serviços, proxy reverso e clusters virtualizados.</p>
+            </div>
+          </article>
+
+          <article class="hex-card reveal" data-category="cloud-sec">
+            <div class="hex-card-inner">
+              <div class="hex-badge-row">
+                <span class="target-badge">🛡</span>
+                <span class="hex-category">Cybersecurity</span>
+              </div>
+              <h4>Fortinet FortiGate &amp; pfSense</h4>
+              <p>Firewalls NGFW, segmentação VLAN, VPNs criptografadas, IDS/IPS, EDR corporativo (Bitdefender) e resposta a incidentes.</p>
+            </div>
+          </article>
+
+          <article class="hex-card reveal" data-category="code-data">
+            <div class="hex-card-inner">
+              <div class="hex-badge-row">
+                <span class="target-badge">⇄</span>
+                <span class="hex-category">Integrações</span>
+              </div>
+              <h4>APIs REST, Git &amp; GitHub</h4>
+              <p>Versionamento de código, documentação e testes em Postman, autenticação OAuth2/JWT e entrega contínua.</p>
+            </div>
+          </article>
+
+          <article class="hex-card reveal" data-category="cloud-sec erp-atlassian">
+            <div class="hex-card-inner">
+              <div class="hex-badge-row">
+                <span class="target-badge">✓</span>
+                <span class="hex-category">Governança</span>
+              </div>
+              <h4>ITIL, COBIT, Backup Veeam &amp; LGPD</h4>
+              <p>Gestão de projetos de TI, levantamento de requisitos com áreas de negócio, continuidade 3-2-1 e controle CAPEX/OPEX.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FEATURED PROJECT / CONSULTANCY: SETFLOW.TECH ==================== -->
+    <section class="section section-alt" id="setflow">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">// Empreendimento &amp; Consultoria em Produção</span>
+          <h2 class="section-title">Conheça a <span class="text-neon">Setflow.tech</span></h2>
+          <p class="section-desc">
+            Minha frente de consultoria especializada em automação inteligente, sistemas corporativos, cloud e infraestrutura para empresas em todo o Brasil.
+          </p>
+        </div>
+
+        <div class="setflow-portal reveal">
+          <div>
+            <span class="setflow-domain-pill">⚡ HTTPS://SETFLOW.TECH</span>
+            <h3>Automação n8n, Agentes de IA, Sistemas &amp; Cloud sob medida</h3>
+            <p style="color:#cfd8df; margin-bottom:0.5rem;">
+              A <strong>Setflow</strong> une mais de 12 anos de experiência prática em engenharia de sistemas e infraestrutura para eliminar tarefas repetitivas e garantir que a operação tecnológica de pequenas e médias empresas rode com segurança e previsibilidade — remotamente em todo o Brasil e presencialmente em Mogi Guaçu/SP e região.
+            </p>
+
+            <div class="setflow-pillars">
+              <div class="sf-pillar">
+                <strong>01 · Automação &amp; Agentes de IA</strong>
+                <span>Fluxos n8n e Make, integrações REST/Webhooks, atendimento inteligente 24/7 e governança corporativa de IA (Claude, GPT, Gemini).</span>
+              </div>
+              <div class="sf-pillar">
+                <strong>02 · Sistemas Corporativos</strong>
+                <span>Implantação e evolução de Jira, Jira Service Management, Confluence, Google Workspace e Oracle NetSuite (SuiteScript).</span>
+              </div>
+              <div class="sf-pillar">
+                <strong>03 · Cloud, Linux &amp; Servidores</strong>
+                <span>Ambientes AWS e Azure, Docker, Nginx, Linux (Ubuntu/Debian/RHEL) e Windows Server / Active Directory.</span>
+              </div>
+              <div class="sf-pillar">
+                <strong>04 · Cibersegurança &amp; Continuidade</strong>
+                <span>Firewalls FortiGate e pfSense, VLANs, VPN, MFA, monitoramento pró-ativo e backup automatizado com testes de restauração.</span>
+              </div>
+            </div>
+
+            <div class="hero-cta-group">
+              <span class="btn-wrapper">
+                <a href="https://setflow.tech/" target="_blank" rel="noopener noreferrer" class="btn-hex">
+                  Acessar setflow.tech ↗
+                </a>
+              </span>
+              <span class="btn-wrapper btn-wrapper-cyan">
+                <a href="https://wa.me/5519978034464?text=Ol%C3%A1%20Stefan!%20Vim%20pelo%20seu%20portf%C3%B3lio%20no%20GitHub." target="_blank" rel="noopener noreferrer" class="btn-hex btn-hex-white">
+                  Falar no WhatsApp
+                </a>
+              </span>
+            </div>
+          </div>
+
+          <!-- Custom SVG Characters Showcase (Automation Mech + Cloud Sentinel) -->
+          <div class="setflow-artwork">
+            <img
+              src="assets/bot-automation.svg"
+              alt="Personagem robô SVG de automação n8n e IA entre cacto mandacaru e ipê bioluminescente"
+              width="320"
+              height="284"
+            />
+            <img
+              src="assets/sentinel-cloud.svg"
+              alt="Personagem sentinela SVG de Cloud AWS/Azure e segurança com araucária e coqueiro cyber"
+              width="300"
+              height="266"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EXPERIENCE TIMELINE (01 - 04) ==================== -->
+    <section class="section" id="trajetoria">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">// Histórico de Missões</span>
+          <h2 class="section-title">Trajetória <span class="text-neon">Profissional</span></h2>
+          <p class="section-desc">
+            De técnico de infraestrutura a coordenador de TI e especialista de sistemas em multinacional de APIs.
+          </p>
+        </div>
+
+        <div class="journey-list">
+          <!-- 01 Sensedia -->
+          <article class="journey-row reveal">
+            <div class="journey-num">01</div>
+            <div>
+              <div class="journey-header">
+                <div>
+                  <h3 class="journey-role">Systems Specialist (IT Systems Business Partner)</h3>
+                  <span class="journey-company">Sensedia · Campinas, SP (Referência Global em APIs &amp; Integrações)</span>
+                </div>
+                <span class="journey-period">Abr 2022 — Atual</span>
+              </div>
+              <ul class="journey-bullets">
+                <li>Atuo como ponte estratégica entre negócio e tecnologia, conduzindo projetos do levantamento de requisitos à entrega em produção.</li>
+                <li>Automatizo processos e integrações entre sistemas corporativos com <strong>n8n, Node.js e APIs REST</strong>, eliminando trabalho manual entre equipes.</li>
+                <li>Sustento e evoluo o ERP <strong>Oracle NetSuite</strong> com customizações em <strong>SuiteScript (JavaScript)</strong> e governança de perfis e acessos.</li>
+                <li>Administro a suíte <strong>Atlassian (Jira, Jira Service Management e Confluence)</strong> — workflows, portais de atendimento e automações.</li>
+                <li>Lidero a gestão de acessos e governança de ferramentas de <strong>IA (Claude, ChatGPT, Gemini, NotebookLM, OpenCode)</strong> e apoio em <strong>AWS (EC2, S3, VPC)</strong> e firewalls <strong>FortiGate</strong>.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 02 Setflow -->
+          <article class="journey-row reveal">
+            <div class="journey-num">02</div>
+            <div>
+              <div class="journey-header">
+                <div>
+                  <h3 class="journey-role">Consultor &amp; Especialista em Automação, Cloud e IA</h3>
+                  <span class="journey-company">Setflow (<a href="https://setflow.tech/" target="_blank" rel="noopener noreferrer" class="text-neon">setflow.tech</a>) · Mogi Guaçu, SP &amp; Remoto Brasil</span>
+                </div>
+                <span class="journey-period">Consultoria &amp; Projetos</span>
+              </div>
+              <ul class="journey-bullets">
+                <li>Arquitetura de fluxos autônomos e agentes de IA em <strong>n8n e Make</strong> integrados a ERPs, CRMs e canais digitais.</li>
+                <li>Implantação e governança de <strong>Google Workspace, Jira/JSM, Oracle NetSuite</strong> e ferramentas corporativas de IA generativa.</li>
+                <li>Estruturação de servidores <strong>Linux (Docker, Nginx), Windows Server/AD, nuvem AWS/Azure</strong> e segurança com <strong>FortiGate e pfSense</strong>.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 03 Agristar & Baseio -->
+          <article class="journey-row reveal">
+            <div class="journey-num">03</div>
+            <div>
+              <div class="journey-header">
+                <div>
+                  <h3 class="journey-role">Analista de Infraestrutura &amp; Tecnologia da Informação</h3>
+                  <span class="journey-company">Agristar do Brasil &amp; Baseio (Distribuidora Portfólio Heineken)</span>
+                </div>
+                <span class="journey-period">Jul 2019 — Mar 2022</span>
+              </div>
+              <ul class="journey-bullets">
+                <li>Gestão de infraestrutura crítica de servidores físicos, clusters virtualizados (<strong>Dell EMC / VMware</strong>) e nuvem <strong>Amazon AWS</strong>.</li>
+                <li>Administração de firewalls (<strong>pfSense, Endian</strong>), redes corporativas, políticas de backup com <strong>Veeam</strong> e resposta a incidentes de segurança.</li>
+                <li>Sustentação de ERPs (Senior Sapiens, ERP Control), painéis de BI em <strong>Qlik Sense</strong> e gestão orçamentária de TI (CAPEX &amp; OPEX).</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 04 Cerâmica Lanzi -->
+          <article class="journey-row reveal">
+            <div class="journey-num">04</div>
+            <div>
+              <div class="journey-header">
+                <div>
+                  <h3 class="journey-role">De Técnico de Informática a Analista de Sistemas &amp; Coordenador de TI</h3>
+                  <span class="journey-company">Cerâmica Lanzi · Mogi Guaçu, SP</span>
+                </div>
+                <span class="journey-period">Jul 2014 — Jul 2019</span>
+              </div>
+              <ul class="journey-bullets">
+                <li><strong>Coordenador de TI:</strong> Liderança da equipe, gestão dos ERPs Senior e TOTVS RM, BI Qlik Sense, nuvem <strong>Microsoft Azure</strong>, segurança e orçamento.</li>
+                <li><strong>Analista de Sistemas:</strong> Desenvolvimento de telas, relatórios, integrações e consultas em <strong>SQL Server, MySQL e Firebird</strong>.</li>
+                <li><strong>Base de Infraestrutura:</strong> Implantação de servidores Windows e Linux, Active Directory, GPO, firewalls pfSense/Cisco Meraki, IDS/IPS Snort e VPNs.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== BIO & PORTAL PORTRAIT ==================== -->
+    <section class="section section-alt" id="sobre">
+      <div class="container bio-grid">
+        <div class="portal-avatar-wrap reveal">
+          <div class="bubbling-portal-ring">
+            <div class="portal-photo-mask" id="portal-photo-mask">
+              <img
+                src="assets/profile.jpg"
+                alt="Foto de perfil de Carlos Stefan de Oliveira da Costa"
+                class="avatar-real"
+                width="330"
+                height="330"
+              />
+              <img
+                src="assets/character-stefan.svg"
+                alt="Avatar ilustrado em SVG de Carlos Stefan"
+                class="avatar-alt"
+                width="330"
+                height="330"
+              />
+            </div>
+          </div>
+          <button type="button" class="dimension-switch-btn" id="dimension-switch-btn">
+            🌀 Alternar Dimensão: Avatar SVG
+          </button>
+        </div>
+
+        <div class="bio-content reveal">
+          <span class="section-kicker">// Quem está por trás do código e dos fluxos</span>
+          <h3>Quem é <span class="text-neon">Carlos Stefan</span>?</h3>
+          <p>
+            Sou apaixonado por resolver problemas reais combinando <strong>visão de negócio, código limpo, automação inteligente e infraestrutura sólida</strong>. Ao longo de mais de uma década em TI, vivenciei cada camada da tecnologia — do cabo de rede e firewall à arquitetura cloud, APIs REST e agentes de Inteligência Artificial.
+          </p>
+          <p>
+            Hoje, como <strong>Systems Specialist na Sensedia</strong> e através da <a href="https://setflow.tech/" target="_blank" rel="noopener noreferrer" class="text-neon"><strong>Setflow.tech</strong></a>, ajudo times a trabalharem com zero retrabalho manual: integrando <strong>Oracle NetSuite, Jira, n8n, Node.js, AWS</strong> e governando o uso produtivo e seguro de IA generativa.
+          </p>
+
+          <div class="certs-grid" aria-label="Formação e Certificações">
+            <span class="cert-pill">🛡 Fortinet NSE 1 — Network Security</span>
+            <span class="cert-pill">☁ AWS Foundations — Cloud Essentials</span>
+            <span class="cert-pill">⚙ DevOps &amp; Análise e Desenv. de Sistemas</span>
+            <span class="cert-pill">🐧 Linux: Configuração &amp; Gerenciamento</span>
+            <span class="cert-pill">🔐 Segurança da Informação — eSecurity</span>
+            <span class="cert-pill">🌐 Git, GitHub &amp; Cisco CCNA Prep</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== HIGH-CONTRAST NEON CONTACT PORTAL ==================== -->
+    <section class="section" id="contato">
+      <div class="container">
+        <div class="contact-neon-card reveal">
+          <h2>Pronto para automatizar o próximo nível?</h2>
+          <p>
+            Vamos conversar sobre automação com n8n e Node.js, agentes de IA, integrações de APIs, Oracle NetSuite, Atlassian ou arquitetura Cloud.
+          </p>
+
+          <div class="contact-links-grid">
+            <a href="https://setflow.tech/" target="_blank" rel="noopener noreferrer" class="btn-contact-pill">
+              🌐 setflow.tech
+            </a>
+            <a href="https://www.linkedin.com/in/carlosstefan" target="_blank" rel="noopener noreferrer" class="btn-contact-pill">
+              💼 LinkedIn
+            </a>
+            <a href="https://github.com/StefanOliveira" target="_blank" rel="noopener noreferrer" class="btn-contact-pill">
+              🐙 GitHub
+            </a>
+            <a href="https://wa.me/5519978034464" target="_blank" rel="noopener noreferrer" class="btn-contact-pill">
+              💬 WhatsApp (19) 97803-4464
+            </a>
+            <a href="mailto:carlos.stefan86@yahoo.com.br" class="btn-contact-pill">
+              ✉ E-mail Direto
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="#topo" class="brand-logo">
+        <img src="assets/logo.svg" alt="Stefan Oliveira" width="165" height="38" />
+      </a>
+      <p class="footer-copy">
+        © 2026 Carlos Stefan de Oliveira da Costa · Mogi Guaçu / Campinas, SP ·
+        <a href="https://setflow.tech/" target="_blank" rel="noopener noreferrer" class="text-neon">setflow.tech</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

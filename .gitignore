@@ -1,0 +1,27 @@
+# Arquivos locais de referência / dados sensíveis (endereço residencial nos PDFs brutos)
+*.pdf
+1652977745158.jpg
+
+# Sistema Operacional
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editores & IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs, dependências opcionais e variáveis locais
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.env
+.env.*
+dist/
+.cache/

@@ -1,0 +1,226 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 560" fill="none">
+  <defs>
+    <radialGradient id="portalCore" cx="50%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#B7FF00" stop-opacity="0.95"/>
+      <stop offset="28%" stop-color="#37FD76" stop-opacity="0.85"/>
+      <stop offset="62%" stop-color="#08AC39" stop-opacity="0.45"/>
+      <stop offset="85%" stop-color="#00B7D7" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#050D10" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rimGreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#37FD76"/>
+      <stop offset="100%" stop-color="#00B7D7"/>
+    </linearGradient>
+    <linearGradient id="poloGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#341B42"/>
+      <stop offset="55%" stop-color="#22122D"/>
+      <stop offset="100%" stop-color="#130B1B"/>
+    </linearGradient>
+    <linearGradient id="skinGrad" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#E6B28E"/>
+      <stop offset="65%" stop-color="#C98F6B"/>
+      <stop offset="100%" stop-color="#A66F4E"/>
+    </linearGradient>
+    <linearGradient id="leafNeon" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#37FD76"/>
+      <stop offset="100%" stop-color="#0A3D2E"/>
+    </linearGradient>
+    <filter id="glowStrong" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="glowSoft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Dimensional Portal Vortex Backdrop -->
+  <circle cx="280" cy="265" r="225" fill="url(#portalCore)"/>
+  <g opacity="0.85" filter="url(#glowSoft)">
+    <ellipse cx="280" cy="265" rx="195" ry="185" stroke="#37FD76" stroke-width="3" stroke-dasharray="28 14 8 14"/>
+    <ellipse cx="280" cy="265" rx="168" ry="176" stroke="#B7FF00" stroke-width="2" stroke-dasharray="18 22" opacity="0.7"/>
+    <ellipse cx="280" cy="265" rx="212" ry="198" stroke="#00B7D7" stroke-width="1.8" stroke-dasharray="10 26" opacity="0.65"/>
+  </g>
+
+  <!-- Portal Slime / Energy Bubbles -->
+  <circle cx="95" cy="180" r="11" fill="#37FD76" opacity="0.85" filter="url(#glowSoft)"/>
+  <circle cx="76" cy="210" r="5.5" fill="#B7FF00" opacity="0.9"/>
+  <circle cx="468" cy="195" r="13" fill="#37FD76" opacity="0.8" filter="url(#glowSoft)"/>
+  <circle cx="486" cy="230" r="6" fill="#00B7D7" opacity="0.9"/>
+  <circle cx="122" cy="390" r="8" fill="#37FD76" opacity="0.75"/>
+  <circle cx="445" cy="382" r="9" fill="#B7FF00" opacity="0.75"/>
+
+  <!-- Background Bioluminescent Brazilian Flora (Left & Right Costela-de-Adao + Samambaia) -->
+  <!-- Left Monstera Leaf -->
+  <g opacity="0.92">
+    <path d="M115 470 C60 440, 38 380, 56 325 C72 332, 85 348, 82 360 C92 342, 74 312, 85 292 C108 302, 120 328, 114 345 C128 326, 118 295, 136 284 C162 308, 165 365, 152 418 Z" fill="#082822" stroke="#37FD76" stroke-width="2"/>
+    <path d="M128 455 Q102 375 134 292" stroke="#37FD76" stroke-width="2" stroke-opacity="0.7"/>
+    <!-- Left Tropical Samambaia Frond -->
+    <path d="M98 485 Q48 445 24 398" stroke="#00B7D7" stroke-width="2.5" stroke-linecap="round"/>
+    <ellipse cx="42" cy="416" rx="12" ry="4" transform="rotate(-25 42 416)" fill="#00B7D7" fill-opacity="0.45"/>
+    <ellipse cx="58" cy="434" rx="14" ry="4.5" transform="rotate(-20 58 434)" fill="#37FD76" fill-opacity="0.55"/>
+    <ellipse cx="74" cy="452" rx="13" ry="4.5" transform="rotate(-15 74 452)" fill="#00B7D7" fill-opacity="0.45"/>
+  </g>
+
+  <!-- Right Monstera + Cyber Palm Frond -->
+  <g opacity="0.92">
+    <path d="M445 470 C500 440, 522 380, 504 325 C488 332, 475 348, 478 360 C468 342, 486 312, 475 292 C452 302, 440 328, 446 345 C432 326, 442 295, 424 284 C398 308, 395 365, 408 418 Z" fill="#082822" stroke="#37FD76" stroke-width="2"/>
+    <path d="M432 455 Q458 375 426 292" stroke="#37FD76" stroke-width="2" stroke-opacity="0.7"/>
+    <path d="M462 485 Q512 445 536 398" stroke="#B7FF00" stroke-width="2.5" stroke-linecap="round"/>
+    <ellipse cx="518" cy="416" rx="12" ry="4" transform="rotate(25 518 416)" fill="#37FD76" fill-opacity="0.6"/>
+    <ellipse cx="502" cy="434" rx="14" ry="4.5" transform="rotate(20 502 434)" fill="#00B7D7" fill-opacity="0.5"/>
+    <ellipse cx="486" cy="452" rx="13" ry="4.5" transform="rotate(15 486 452)" fill="#37FD76" fill-opacity="0.6"/>
+  </g>
+
+  <!-- Holographic Workflow Connections Behind Character -->
+  <g stroke="url(#rimGreen)" stroke-width="1.8" stroke-dasharray="5 5" opacity="0.8">
+    <path d="M135 135 Q205 150 225 195"/>
+    <path d="M425 130 Q355 150 335 195"/>
+    <path d="M125 315 Q175 310 195 295"/>
+  </g>
+
+  <!-- Floating HUD Node 1: n8n + API -->
+  <g transform="translate(52, 92)" filter="url(#glowSoft)">
+    <polygon points="10,0 116,0 126,10 126,44 116,54 10,54 0,44 0,10" fill="#08161A" stroke="#37FD76" stroke-width="2"/>
+    <circle cx="22" cy="27" r="6" fill="#37FD76"/>
+    <circle cx="42" cy="18" r="4.5" fill="#00B7D7"/>
+    <circle cx="42" cy="36" r="4.5" fill="#B7FF00"/>
+    <line x1="27" y1="25" x2="38" y2="19" stroke="#37FD76" stroke-width="2"/>
+    <line x1="27" y1="29" x2="38" y2="35" stroke="#37FD76" stroke-width="2"/>
+    <text x="56" y="25" fill="#FFFFFF" font-family="Orbitron, monospace" font-weight="700" font-size="11">n8n</text>
+    <text x="56" y="40" fill="#37FD76" font-family="monospace" font-weight="700" font-size="10">API FLOW</text>
+  </g>
+
+  <!-- Floating AI Companion Drone Bot (Top Right) -->
+  <g transform="translate(392, 74)" filter="url(#glowSoft)">
+    <!-- Drone Antenna -->
+    <line x1="55" y1="14" x2="55" y2="2" stroke="#00B7D7" stroke-width="2.5"/>
+    <circle cx="55" cy="2" r="4" fill="#37FD76"/>
+    <!-- Drone Body -->
+    <rect x="20" y="14" width="70" height="46" rx="18" fill="#0B1B20" stroke="#00B7D7" stroke-width="2.5"/>
+    <!-- Visor -->
+    <rect x="29" y="23" width="52" height="22" rx="9" fill="#040B0D" stroke="#37FD76" stroke-width="1.5"/>
+    <!-- Glowing Bot Eyes -->
+    <circle cx="44" cy="34" r="4.5" fill="#37FD76"/>
+    <circle cx="66" cy="34" r="4.5" fill="#37FD76"/>
+    <path d="M51 39 Q55 43 59 39" stroke="#00B7D7" stroke-width="2" stroke-linecap="round"/>
+    <!-- Hover Thruster Ring -->
+    <ellipse cx="55" cy="67" rx="22" ry="5" fill="#37FD76" fill-opacity="0.45"/>
+    <text x="30" y="84" fill="#00B7D7" font-family="Orbitron, monospace" font-weight="700" font-size="9" letter-spacing="1">AI AGENT</text>
+  </g>
+
+  <!-- Floating Cloud/SuiteScript Badge (Middle Left) -->
+  <g transform="translate(36, 286)" filter="url(#glowSoft)">
+    <polygon points="8,0 104,0 112,8 112,38 104,46 8,46 0,38 0,8" fill="#08161A" stroke="#00B7D7" stroke-width="1.8"/>
+    <text x="14" y="20" fill="#00B7D7" font-family="Orbitron, monospace" font-weight="700" font-size="10">AWS · CLOUD</text>
+    <text x="14" y="35" fill="#EDEDED" font-family="monospace" font-size="10">&lt;Node.js/&gt;</text>
+  </g>
+
+  <!-- ================= CYBER-STEFAN CHARACTER ================= -->
+  <g id="cyberStefan">
+    <!-- Torso / Polo Shirt -->
+    <path d="M156 500 L166 346 C168 312, 198 292, 232 286 L328 286 C362 292, 392 312, 394 346 L404 500 Z" fill="url(#poloGrad)" stroke="#37FD76" stroke-width="2.2"/>
+
+    <!-- Neon Tech Seam Lines on Shoulders -->
+    <path d="M172 336 Q200 315 232 308" stroke="#37FD76" stroke-width="2" stroke-opacity="0.65"/>
+    <path d="M388 336 Q360 315 328 308" stroke="#00B7D7" stroke-width="2" stroke-opacity="0.65"/>
+
+    <!-- Collar & Lanyard -->
+    <path d="M236 282 L262 324 L280 304 L298 324 L324 282 Z" fill="#2A1538" stroke="#4D2B63" stroke-width="2"/>
+    <!-- Orange inner collar accent (from real photo!) -->
+    <path d="M265 294 L280 310 L295 294" stroke="#FF7A1A" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- Tech Lanyard -->
+    <path d="M245 292 L272 372 L288 372 L315 292" stroke="#5B3482" stroke-width="7" stroke-linecap="round"/>
+    <path d="M245 292 L272 372 M315 292 L288 372" stroke="#37FD76" stroke-width="1.2" stroke-dasharray="4 6"/>
+    <circle cx="280" cy="322" r="3" fill="#FFFFFF"/>
+    <circle cx="280" cy="342" r="3" fill="#FFFFFF"/>
+
+    <!-- Embroidered Chest Portal Emblem -->
+    <g transform="translate(316, 338)">
+      <circle cx="12" cy="10" r="8" fill="#37FD76" fill-opacity="0.2" stroke="#37FD76" stroke-width="1.8"/>
+      <path d="M10 6 L16 10 L10 14 Z" fill="#FFFFFF"/>
+      <text x="-4" y="27" fill="#D8C7E8" font-family="monospace" font-weight="700" font-size="8.5" letter-spacing="1">SETFLOW</text>
+    </g>
+
+    <!-- Neck -->
+    <path d="M248 258 L248 294 Q280 308 312 294 L312 258 Z" fill="#B97E5B"/>
+
+    <!-- Ears -->
+    <ellipse cx="222" cy="198" rx="9" ry="16" fill="#C68B67" stroke="#8C593B" stroke-width="1.5"/>
+    <ellipse cx="338" cy="198" rx="9" ry="16" fill="#C68B67" stroke="#8C593B" stroke-width="1.5"/>
+
+    <!-- Head (Bald Dome with Cyber Neon Rim Highlight) -->
+    <path d="M225 186 C225 128, 335 128, 335 186 L333 226 C331 264, 306 284, 280 284 C254 284, 229 264, 227 226 Z" fill="url(#skinGrad)"/>
+    <!-- Subtle Neon Rim Light on Head -->
+    <path d="M227 182 C228 134, 274 130, 290 132" stroke="#37FD76" stroke-width="2.5" stroke-linecap="round" opacity="0.75"/>
+    <path d="M333 182 C332 146, 312 135, 296 133" stroke="#00B7D7" stroke-width="2" stroke-linecap="round" opacity="0.65"/>
+
+    <!-- Eyebrows -->
+    <path d="M239 177 Q254 171 269 176" stroke="#1E1816" stroke-width="5" stroke-linecap="round"/>
+    <path d="M291 176 Q306 171 321 177" stroke="#1E1816" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Full Beard & Mustache (Authentic to Portrait) -->
+    <path d="M227 206 C228 228, 236 238, 246 240 C252 232, 266 227, 280 227 C294 227, 308 232, 314 240 C324 238, 332 228, 333 206 C335 246, 318 286, 280 288 C242 286, 225 246, 227 206 Z" fill="#1C1718"/>
+    <!-- Beard Texture Highlights -->
+    <path d="M248 258 Q264 276 280 278 Q296 276 312 258" stroke="#342C2E" stroke-width="2" fill="none"/>
+    <!-- Mustache & Smile Line -->
+    <path d="M254 235 Q280 225 306 235" stroke="#141011" stroke-width="7" stroke-linecap="round"/>
+    <path d="M265 242 Q280 247 295 242" stroke="#D99B78" stroke-width="3" stroke-linecap="round"/>
+    <path d="M273 250 Q280 253 287 250" stroke="#110E0F" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Nose -->
+    <path d="M280 188 L275 217 Q280 223 287 217" stroke="#9B6242" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+
+    <!-- Eyes behind glasses -->
+    <ellipse cx="255" cy="191" rx="6" ry="4.5" fill="#FFFFFF"/>
+    <circle cx="255" cy="191" r="3.2" fill="#2A1D17"/>
+    <circle cx="256.2" cy="189.8" r="1.1" fill="#37FD76"/>
+
+    <ellipse cx="305" cy="191" rx="6" ry="4.5" fill="#FFFFFF"/>
+    <circle cx="305" cy="191" r="3.2" fill="#2A1D17"/>
+    <circle cx="306.2" cy="189.8" r="1.1" fill="#37FD76"/>
+
+    <!-- Rectangular Dark Glasses with Neon Code Reflection -->
+    <g>
+      <rect x="234" y="180" width="41" height="24" rx="5" fill="#37FD76" fill-opacity="0.08" stroke="#181518" stroke-width="4.2"/>
+      <rect x="285" y="180" width="41" height="24" rx="5" fill="#00B7D7" fill-opacity="0.08" stroke="#181518" stroke-width="4.2"/>
+      <path d="M275 189 Q280 186 285 189" stroke="#181518" stroke-width="4"/>
+      <line x1="224" y1="188" x2="234" y2="188" stroke="#181518" stroke-width="3.5"/>
+      <line x1="326" y1="188" x2="336" y2="188" stroke="#181518" stroke-width="3.5"/>
+      <!-- Cyber HUD Glint on Lenses -->
+      <line x1="240" y1="185" x2="250" y2="198" stroke="#37FD76" stroke-width="1.8" stroke-opacity="0.6" stroke-linecap="round"/>
+      <line x1="291" y1="185" x2="301" y2="198" stroke="#00B7D7" stroke-width="1.8" stroke-opacity="0.6" stroke-linecap="round"/>
+    </g>
+
+    <!-- Crossed Forearms (Signature Stance + Stylized Tattoo Art!) -->
+    <!-- Sleeve Ends -->
+    <path d="M158 372 L206 378 L196 426 L150 416 Z" fill="#1C0E26" stroke="#37FD76" stroke-width="1.5"/>
+    <path d="M402 372 L354 378 L364 426 L410 416 Z" fill="#1C0E26" stroke="#00B7D7" stroke-width="1.5"/>
+
+    <!-- Upper Crossed Arm (Left-to-Right with Geometric Cyber Tattoo) -->
+    <path d="M188 392 C232 374, 315 376, 368 402 C378 416, 372 438, 352 442 C298 438, 232 432, 186 424 Z" fill="url(#skinGrad)" stroke="#8F5B3C" stroke-width="1.8"/>
+    <!-- Stylized Tattoo Detail 1 (Geometric Emblem / Crest on Right Forearm) -->
+    <g opacity="0.48" stroke="#1D2228" stroke-width="1.8" fill="none">
+      <circle cx="312" cy="409" r="16"/>
+      <polygon points="312,395 325,409 312,423 299,409"/>
+      <line x1="282" y1="404" x2="294" y2="404"/>
+      <line x1="280" y1="412" x2="294" y2="412"/>
+    </g>
+
+    <!-- Lower Crossed Arm (Right-to-Left Foreground with Raven Wing Tattoo Homage!) -->
+    <path d="M174 416 C222 402, 304 408, 356 428 C362 444, 350 462, 330 462 C276 462, 214 456, 174 444 Z" fill="#C98D69" stroke="#8A5638" stroke-width="1.8"/>
+    <!-- Stylized Raven Tattoo Silhouette (Authentic nod to portrait!) -->
+    <path d="M212 434 L230 418 L244 426 L262 416 L254 436 L266 444 L242 444 L228 451 L230 439 Z" fill="#1D2426" opacity="0.58"/>
+
+    <!-- Bottom Chamfered Portal Base Frame -->
+    <polygon points="118,484 442,484 462,504 442,524 118,524 98,504" fill="#071317" stroke="url(#rimGreen)" stroke-width="2.5" filter="url(#glowSoft)"/>
+    <text x="280" y="509" text-anchor="middle" fill="#37FD76" font-family="Orbitron, monospace" font-weight="800" font-size="13" letter-spacing="2.5">CARLOS STEFAN · SYSTEMS &amp; AI</text>
+  </g>
+</svg>
